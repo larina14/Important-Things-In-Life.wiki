@@ -1,0 +1,1 @@
+You can't just go through life expecting things to go your way. You also can't go through life making others do your dirty deeds. If you try something you never know it could've been your passion and if you didn't try you wouldn't known. If you try your best and set your mind on something you can achieve any goal. 
